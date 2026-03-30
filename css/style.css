@@ -1,0 +1,100 @@
+/* fonte de texto */
+
+    .roboto-400 {
+        font-family: "Roboto", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: italic;
+        font-variation-settings: "wdth" 100;
+    }
+
+    .header-style{
+        padding-left: 10px; 
+        padding-right: 10px; 
+        background-color: #F89A32; 
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center
+    }
+
+/* alinhamento de texto */
+
+    .conteiner{
+        align-items: center;
+        flex-direction: column;
+        display: flex;
+        justify-content: center;
+    }
+
+    .center{
+        display: flex; 
+        align-items: center;
+    }
+
+    .text-center{
+        text-align: center;
+    }
+    
+    .bg-panel{
+        background: white;
+    }
+    
+/* botões*/
+
+    .botao1-style{
+        background-color: #F89A32; 
+        margin-right: 5px; 
+        padding: 20px; 
+        border-radius: 25px; 
+        border: groove #a55f0e;
+        cursor: pointer;
+    }
+
+    .botao2-style{
+        background-color: #F89A32; 
+        margin-right: 5px; 
+        padding: 20px; 
+        border-radius: 25px; 
+        border: groove #a55f0e;
+        cursor: pointer;
+    }
+
+    .bt-1{
+        background: #a55f0e;
+        color: white;
+        border-radius: 5px;
+        padding: 10px;
+        border: 1px solid gray;
+        width: 100%;
+    }
+
+    .bt-google{
+        background: white;
+        border-radius: 5px;
+        padding: 10px;
+        border: 1px solid gray;
+        margin: 20px;
+        width: 90%;
+    }
+
+    .style-voltar{
+        text-decoration: none;
+        color: #3483fa;
+    }
+
+    .h1-style{
+        padding-left: 10px;
+        color: white;
+    }
+
+    a{
+        text-decoration: none;
+        color: rgb(29, 29, 29);
+    }
+
+    .caption{
+        font-size: 13px;
+        color: gray;
+    }
+
+    
