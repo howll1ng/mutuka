@@ -1,0 +1,45 @@
+
+    
+    .tam.icone{
+        width: 10%;
+    }
+
+    .tam-text{
+        width: 90%;
+    }
+
+    .top{
+        top: 50px;
+        position: relative;
+    }
+
+    .bg-page{
+        background: #F89A32;
+    }
+
+    .digite-email{
+        color: gray;
+    }
+
+    .input-email{
+        height: 26px;
+        border-radius: 5px;
+        padding: 10px;
+        border: 1px solid gray;
+        margin: 20px;
+        width: 85%;
+    }
+
+    
+
+    .borda {
+        border-radius: 20px;
+        border: 1px solid rgb(197, 196, 196);
+        width: 400px;
+        
+    }
+
+    .criar-conta {
+        display: flex;
+        justify-content: center;
+    }

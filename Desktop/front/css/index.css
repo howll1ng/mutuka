@@ -1,0 +1,42 @@
+footer{
+  position: absolute;
+  bottom: 0;
+}
+
+section{
+/* tamanho vertical */
+  height: 450px;
+
+/* atributos da imagem */
+  background-image: url('../assets/imagem-laranjas.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+/* alinhamento*/
+  align-items: center;
+  justify-content: center;
+  display: flex;
+
+/* filtro */
+  filter: grayscale(30%);
+  opacity: 20%;
+  box-shadow: inset 4px 40px 15px #F89A32;
+}
+
+.footer-style{
+  background: rgb(236, 236, 236);
+  width: 100%;
+  color: rgb(15, 15, 15);
+  font-size: 12px;
+}
+
+.pad-right{
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.fotter-font2{
+  color: gray;
+  padding-top: 6px;
+}
